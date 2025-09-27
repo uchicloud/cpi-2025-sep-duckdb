@@ -1,0 +1,17 @@
+[project]
+name = "aozora"
+version = "0.1.0"
+description = "study duckdb"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=1.4.0",
+    "jupysql>=0.11.1",
+    "ipykernel>=6.30.1",
+    "lindera-py>=0.45.0",
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
+    "streamlit>=1.50.0",
+    "streamlit-searchbox>=0.1.23",
+]
